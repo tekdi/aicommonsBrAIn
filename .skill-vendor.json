@@ -1,0 +1,29 @@
+{
+  "_": "Written by upgrade_wiki.py. Do not edit: CI compares these hashes.",
+  "skill_version": "2.26.1",
+  "files": {
+    "scripts/audit_sources.py": "95bf975e6875886003810a1388b4847610492b5bb6e0fedc836f1b1e902d7891",
+    "scripts/brain_config.py": "58f7e7558c835fa3e99ac1a113b9e942b2f6c07dd3988f99ce32ed5aec7ad4ac",
+    "scripts/build_activity_log.py": "ab05599dc6680be80b3aca116c9ab0a29096b067166a7bac342fffc8d4097fb3",
+    "scripts/build_backlinks.py": "b508d4e0f175cacd9612ee4244e9489c73941db0001fe19ff5b972e234d41d8e",
+    "scripts/build_index.py": "99c50f750d9a2b41d554958103bc2642c623609f0852362452fa9aa3162eca29",
+    "scripts/build_rollups.py": "e3cc204fd554c4c1ddaed7288e4efb9be20b3cf33a56db10670f267d5022c06b",
+    "scripts/build_site.py": "81d771e0eb17774444a8ce3706153ce659033fa7fa7bb65c0809d95d49e33d8e",
+    "scripts/find_duplicates.py": "f9e901cab9c590f0231a1468ee261804f0dd7b9d84f6252a66d39110c54f56ed",
+    "scripts/log_activity.py": "28e41a23c16d57c57f23fa9f21b2fe066403a2a45c83b314475e4e95a6faf1f7",
+    "scripts/quality_report.py": "a8891732e13a7c814144f6fe90bea996bef612008d344da97af264a835b3b7b6",
+    "scripts/seed_people_from_crm.py": "6586ab38816e24f98053566bb94e8787b2f2cfb39bceef03419f1cc3466bcdb1",
+    "scripts/sync_schema_vocab.py": "1090c32a0159654dfbd2a16e1a19dba7d8f02838df34b6f4912538dc8b936f1a",
+    "scripts/upgrade_wiki.py": "d3899461be8e730e491dfcd048874f7e6670bbaaf61b6da089aa92257e9d16cd",
+    "scripts/validate_wiki.py": "b956ac1a40e5b7155d22c4e9e6b706788f36dec348cc83d5815076c3358e94ff",
+    "scripts/which_brain.py": "897ebe34f1d5b53d9b628224ee561fa5d775e5eff95367aacb4c9cac1d4fd0d9",
+    "scripts/write_gate.py": "c9a12003b5a5eaf66133e08ec284163b089f62470181e52b0d8191bc863b51d9",
+    "site/app.js": "52882620a3a377cc819f0f4c6c566ecd429f0787e50f4f7ddf7e3c9e7b46b676",
+    "site/index.html": "dfc9a42ae7d2979353272e558d3030af9b36d4d454e3153104d5f926a2c8156b",
+    "site/style.css": "a2c68315fc1549900c00237bbf03267df903d4571a96065e8e242d723d21f348"
+  },
+  "owned": [],
+  "local": [
+    "scripts/local/README.md"
+  ]
+}

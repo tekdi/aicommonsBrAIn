@@ -1,0 +1,380 @@
+# SCHEMA.yml — AI Commons coalition brain (demo)
+#
+# The model. Every bundled script reads folders, vocabularies, references and
+# rules from here. Change the model here, never in scripts/.
+#
+# This is a READ-ONLY, PUBLIC demo brain. It is seeded from public sources and
+# from lightweight frameworks published under CC-BY. It holds no people, no
+# private material and nothing written back by readers.
+
+schema_version: 1
+
+# Fields every entity carries, repeated per type below because the format has
+# no inheritance:
+#   name, type, schema_version   identity and version
+#   aliases                      other names it is known by (dedup)
+#   licence, attribution         licence of THIS entry's content (Master 10) and
+#                                who must be credited. Seeded third-party data
+#                                keeps its own licence; it is never relicensed.
+#   sources                      [{source, method, ref, verified}] — where each
+#                                fact came from (SOURCES.md ids)
+#   external_refs                [{store, id, verified}] — the same thing in
+#                                another system, by that system's id
+#   first_logged, last_updated   bookkeeping dates
+#   last_reviewed, review_interval   when someone confirmed it is still TRUE
+
+entities:
+
+  organization:
+    folder: organizations
+    description: >
+      A body that maintains, operates or stewards something recorded here — a
+      DPG's maintainer, a DPI's operating agency, a standards body. Recorded
+      only because something here points at it. An entry is not an
+      endorsement, a partnership or a member listing, and says nothing about
+      the organization beyond its role in what points at it.
+    orphan_needs_inbound: true
+    fields:
+      name:            { type: str, required: true }
+      type:            { type: str, required: true }
+      schema_version:  { type: int, required: true }
+      aliases:         { type: list }
+      org_type:        { vocab: "7" }
+      headquarters:    { ref: countries }
+      website:         { type: str }
+      licence:         { vocab: "10", required: true }
+      attribution:     { type: str, required: true }
+      sources:         { type: list }
+      external_refs:   { type: list }
+      first_logged:    { type: str }
+      last_updated:    { type: str }
+      superseded_by:   { type: str }
+      superseded_on:   { type: str }
+      supersession_note: { type: str }
+      last_reviewed:   { type: str }
+      review_interval: { type: int }
+
+  country:
+    folder: countries
+    description: >
+      A country, as the axis "what exists where" is answered along. Created
+      only when a DPI or building block entry needs it — the folder is not a
+      gazetteer. Its page is where a reader asks "what is available in my
+      country"; the answer is the entries pointing at it, never prose written
+      here.
+    orphan_needs_inbound: true
+    rollup: { group_by: un_region }
+    fields:
+      name:            { type: str, required: true }
+      type:            { type: str, required: true }
+      schema_version:  { type: int, required: true }
+      aliases:         { type: list }
+      iso3:            { type: str, required: true }
+      un_region:       { vocab: "8", required: true }
+      licence:         { vocab: "10", required: true }
+      attribution:     { type: str, required: true }
+      sources:         { type: list }
+      external_refs:   { type: list }
+      first_logged:    { type: str }
+      last_updated:    { type: str }
+      last_reviewed:   { type: str }
+      review_interval: { type: int }
+
+  building_block:
+    folder: building_blocks
+    description: >
+      A reusable open digital good — software, data, AI model, standard or
+      content — that an implementer can adopt rather than build. Recognised
+      DPGs are seeded from the DPG registry; dpg_status records the registry's
+      verdict and nothing more. Recognition means the good met the DPG
+      Standard; it is not evidence of quality, maturity, fitness for a context
+      or deployment at scale, and must never be presented as such.
+    orphan_exempt: true
+    rollup: { group_by: bb_type }
+    fields:
+      name:            { type: str, required: true }
+      type:            { type: str, required: true }
+      schema_version:  { type: int, required: true }
+      aliases:         { type: list }
+      bb_type:         { list_vocab: "5" }
+      dpg_status:      { vocab: "6" }
+      software_licences: { type: list }
+      dpi_categories:  { list_vocab: "3" }
+      sdgs:            { list_vocab: "1" }
+      sectors:         { list_vocab: "2" }
+      maintainers:     { type: list, list_ref: organizations }
+      deployed_in:     { type: list, list_ref: countries }
+      standards:       { type: list, list_ref: standards }
+      repository:      { type: str }
+      website:         { type: str }
+      licence:         { vocab: "10", required: true }
+      attribution:     { type: str, required: true }
+      sources:         { type: list }
+      external_refs:   { type: list }
+      first_logged:    { type: str }
+      last_updated:    { type: str }
+      superseded_by:   { type: str }
+      superseded_on:   { type: str }
+      supersession_note: { type: str }
+      last_reviewed:   { type: str }
+      review_interval: { type: int }
+
+  dpi:
+    folder: dpi
+    description: >
+      One digital public infrastructure system in one country — a national ID,
+      a payment rail, a data-exchange layer — at the status its sources
+      support. One entry per system per country: the same building block
+      deployed in two countries is two entries, each pointing at the block.
+      A signed MoU or announcement is `Planned`, never `Live`; status is only
+      as strong as the source that states it.
+    rollup: { group_by: dpi_category }
+    fields:
+      name:            { type: str, required: true }
+      type:            { type: str, required: true }
+      schema_version:  { type: int, required: true }
+      aliases:         { type: list }
+      country:         { ref: countries, required: true }
+      dpi_category:    { vocab: "3", required: true }
+      status:          { vocab: "4", required: true }
+      status_as_of:    { type: str }
+      operator:        { ref: organizations }
+      built_on:        { type: list, list_ref: building_blocks }
+      standards:       { type: list, list_ref: standards }
+      sectors:         { list_vocab: "2" }
+      access_model:    { type: str }
+      website:         { type: str }
+      licence:         { vocab: "10", required: true }
+      attribution:     { type: str, required: true }
+      sources:         { type: list }
+      external_refs:   { type: list }
+      first_logged:    { type: str }
+      last_updated:    { type: str }
+      superseded_by:   { type: str }
+      superseded_on:   { type: str }
+      supersession_note: { type: str }
+      last_reviewed:   { type: str }
+      review_interval: { type: int }
+
+  standard:
+    folder: standards
+    description: >
+      A published technical or data standard that DPI and building blocks
+      implement — so interoperability can be asked about directly. Records
+      that the standard exists and who publishes it; it is not a compliance
+      claim about anything that points at it.
+    orphan_exempt: true
+    fields:
+      name:            { type: str, required: true }
+      type:            { type: str, required: true }
+      schema_version:  { type: int, required: true }
+      aliases:         { type: list }
+      publisher:       { ref: organizations }
+      sectors:         { list_vocab: "2" }
+      website:         { type: str }
+      licence:         { vocab: "10", required: true }
+      attribution:     { type: str, required: true }
+      sources:         { type: list }
+      external_refs:   { type: list }
+      first_logged:    { type: str }
+      last_updated:    { type: str }
+      last_reviewed:   { type: str }
+      review_interval: { type: int }
+
+  framework:
+    folder: frameworks
+    description: >
+      A thinking framework published here under CC-BY for anyone to apply — a
+      method for one stage of designing a public-interest solution. Its
+      `credit` says whose thinking it is; a generic framework records common
+      practice, not anyone's proprietary method. A framework here is a
+      lightweight public version: it is not the full practice of whoever is
+      credited, and must not be presented as their complete methodology.
+    orphan_exempt: true
+    rollup: { group_by: workflow_stages }
+    fields:
+      name:            { type: str, required: true }
+      type:            { type: str, required: true }
+      schema_version:  { type: int, required: true }
+      aliases:         { type: list }
+      workflow_stages: { list_vocab: "9", required: true }
+      credit:          { vocab: "11", required: true }
+      credited_to:     { type: str }
+      purpose:         { type: str, required: true }
+      related_frameworks: { type: list, list_ref: frameworks }
+      licence:         { vocab: "10", required: true }
+      attribution:     { type: str, required: true }
+      sources:         { type: list }
+      first_logged:    { type: str }
+      last_updated:    { type: str }
+      superseded_by:   { type: str }
+      superseded_on:   { type: str }
+      supersession_note: { type: str }
+      last_reviewed:   { type: str }
+      review_interval: { type: int }
+
+  term:
+    folder: glossary
+    description: >
+      A term of art in the public digital infrastructure space, with the
+      meaning this brain uses it in. Where sources define a term differently,
+      the entry says so rather than picking one.
+    orphan_exempt: true
+    fields:
+      name:            { type: str, required: true }
+      type:            { type: str, required: true }
+      schema_version:  { type: int, required: true }
+      aliases:         { type: list }
+      related_terms:   { type: list, list_ref: glossary }
+      licence:         { vocab: "10", required: true }
+      attribution:     { type: str, required: true }
+      sources:         { type: list }
+      first_logged:    { type: str }
+      last_updated:    { type: str }
+      last_reviewed:   { type: str }
+      review_interval: { type: int }
+
+# None of the product's convention checks apply: there are no people, no
+# affiliations, no disclosure fields and no delivery edges in this brain.
+checks: []
+
+# No edge here carries a role.
+role_masters: {}
+
+# Every reference must resolve to an entity in this brain.
+external_edges: []
+
+vocabularies:
+  # BEGIN GENERATED — from MASTERS.md by scripts/sync_schema_vocab.py
+  "1":
+    - "Affordable and clean energy"
+    - "Clean water and sanitation"
+    - "Climate action"
+    - "Decent work and economic growth"
+    - "Gender equality"
+    - "Good health and well-being"
+    - "Industry, innovation and infrastructure"
+    - "Life below water"
+    - "Life on land"
+    - "No poverty"
+    - "Partnerships for the goals"
+    - "Peace, justice and strong institutions"
+    - "Quality education"
+    - "Reduced inequalities"
+    - "Responsible consumption and production"
+    - "Sustainable cities and communities"
+    - "Zero hunger"
+  "10":
+    - "CC-BY-4.0"
+    - "CC-BY-SA-4.0"
+    - "CC0-1.0"
+  "11":
+    - "Attributed to a named originator"
+    - "Generic practice"
+  "2":
+    - "Defence"
+    - "Economic affairs"
+    - "Education"
+    - "Environmental protection"
+    - "General public services"
+    - "Health"
+    - "Housing and community amenities"
+    - "Public order and safety"
+    - "Recreation, culture and religion"
+    - "Social protection"
+  "3":
+    - "Consent and data empowerment"
+    - "Data exchange"
+    - "Discovery and open networks"
+    - "Identity"
+    - "Payments"
+    - "Registries"
+    - "Verifiable credentials"
+  "4":
+    - "Discontinued"
+    - "Live"
+    - "Piloting"
+    - "Planned"
+  "5":
+    - "Open AI model"
+    - "Open content"
+    - "Open data"
+    - "Open software"
+    - "Open standard"
+  "6":
+    - "Nominee"
+    - "Not assessed"
+    - "Recognised DPG"
+  "7":
+    - "Academic"
+    - "Company"
+    - "Foundation"
+    - "Government"
+    - "Multilateral"
+    - "Nonprofit"
+    - "Open-source community"
+    - "Standards body"
+  "8":
+    - "Africa"
+    - "Americas"
+    - "Asia"
+    - "Europe"
+    - "Oceania"
+  "9":
+    - "Discovery"
+    - "Persona analysis"
+    - "Problem understanding"
+    - "Tech design"
+    - "UX-led solution design"
+  # END GENERATED
+
+rules:
+
+  # -- Shape ------------------------------------------------------------------
+  - id: country-iso3
+    applies_to: [countries]
+    pattern: { field: iso3, matches: "[A-Z]{3}" }
+    message: "`iso3` must be an ISO 3166-1 alpha-3 code, e.g. KEN"
+
+  - id: framework-credit-named
+    applies_to: [frameworks]
+    when: { field: credit, equals: "Attributed to a named originator" }
+    require: credited_to
+    message: "credited to a named originator, but `credited_to` does not say who"
+
+  - id: dpi-status-dated
+    applies_to: [dpi]
+    require: status_as_of
+    message: "a DPI status with no date cannot be told apart from a stale one"
+
+  # -- Retiring a page ------------------------------------------------------
+  - id: supersession-without-successor
+    when: { field: superseded_on, present: true }
+    require: superseded_by
+    message: "marked superseded but nothing says what replaced it"
+
+  - id: supersession-without-reason
+    when: { field: superseded_by, present: true }
+    require: supersession_note
+    message: "superseded, but no note says why — the reasoning is the thing worth keeping"
+
+  - id: invalid-superseded-by
+    pattern: { field: superseded_by, matches: "[a-z0-9_-]+/[a-z0-9-]+" }
+    message: "`superseded_by` must read <folder>/<slug>, or nothing can resolve it"
+
+  - id: self-supersession
+    not_self: superseded_by
+    message: "`superseded_by` points at this page itself"
+
+  # -- Keeping a page true --------------------------------------------------
+  - id: review-interval-never-reviewed
+    when: { field: review_interval, present: true }
+    require: last_reviewed
+    message: "a review interval is set but nothing records when it was last reviewed"
+
+  - id: unreadable-review-date
+    pattern: { field: last_reviewed, matches: "[0-9]{4}-[0-9]{2}-[0-9]{2}" }
+    message: "`last_reviewed` is not a YYYY-MM-DD date"
+
+  - id: review-overdue
+    stale_after: { date: last_reviewed, interval_months: review_interval }
