@@ -97,13 +97,13 @@ As strong as the source that states it. An MoU, a pledge or an announcement is
 
 ## 5. Building block type
 
-The DPG Standard's categories of digital public good.
+The DPG registry's four categories, as it uses them. Standards are their own
+entity type here, not a building block type.
 
 - Open software
 - Open data
-- Open AI model
-- Open standard
 - Open content
+- Open AI system
 
 ---
 

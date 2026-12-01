@@ -38,12 +38,16 @@ memory of an API.
 | **Licence** | No licence statement for the registry's content (registry page read 2026-12-01; `/terms` and `/legal` return 404). Entries therefore record facts only, in this brain's words, credited "Data: Digital Public Goods Alliance registry" with a link — never the registry's descriptions. |
 
 **Trust for:** `building_blocks` — name, dpg_status, bb_type, sdgs, repository,
-website, and above all `software_licences`, copied exactly as declared (SPDX
-ids). A DPG entry without them fails validation.
+website, dpg_since, aliases, owners (as named), and above all `open_licences`,
+copied exactly as declared. A DPG entry without them fails validation.
 
-**Do not trust for:** maturity, quality, scale of use; deployment countries
-beyond "self-reported by the applicant"; maintainer naming (normalize against
-existing `organizations/` before creating one).
+**Do not trust for:** maturity, quality, scale of use; deployment — its
+country list is self-reported and goes to `reported_deployments`, never
+anywhere that reads as fact; owner naming (the same body appears under several
+names); `sectors`, which uses the registry's own taxonomy, not COFOG.
+
+**Never import:** `contactName`, `contactEmail`, `publicEmail` — personal
+data, and this brain holds none.
 
 ### `cdpi`
 
@@ -76,6 +80,19 @@ have an agreement covering one.
 
 **Do not trust for:** live status anywhere outside India. An agreement or MoU
 is `Planned`, never `Live`.
+
+### `un_m49`
+
+| | |
+|---|---|
+| **What** | ISO 3166-1 codes and UN M49 regions, read from the ISO-3166-Countries-with-Regional-Codes dataset (github.com/lukes) |
+| **Access** | `read` |
+| **Cost** | cheap |
+| **Probe** | The CSV has a row per ISO country with `alpha-3` and `region` filled |
+| **Licence** | Codes and regions are facts from public standards; nothing else is taken |
+
+**Trust for:** `countries.iso3`, `countries.un_region`, the ISO short name kept
+in `aliases`.
 
 ### `authored`
 

@@ -86,7 +86,7 @@ entities:
       A reusable open digital good — software, data, AI model, standard or
       content — that an implementer can adopt rather than build. Recognised
       DPGs are seeded from the DPG registry; dpg_status records the registry's
-      verdict and nothing more. Recognition means the good met the DPG
+      verdict as of dpg_status_as_of and nothing more. Recognition means the good met the DPG
       Standard; it is not evidence of quality, maturity, fitness for a context
       or deployment at scale, and must never be presented as such.
     orphan_exempt: true
@@ -98,15 +98,21 @@ entities:
       aliases:         { type: list }
       bb_type:         { list_vocab: "5" }
       dpg_status:      { vocab: "6" }
-      # The good's own licence(s), as SPDX ids, exactly as its source declares
-      # them — the fact a reader most needs before reusing it. Distinct from
-      # `licence`, which licenses this entry's text.
-      software_licences: { type: list }
+      dpg_status_as_of: { type: str }
+      dpg_since:       { type: str }
+      # The good's own licence(s), copied exactly as its source declares them
+      # (SPDX-style ids, including NC and SA licences) — the fact a reader most
+      # needs before reusing it. Distinct from `licence`, which licenses this
+      # entry's own text.
+      open_licences:   { type: list }
+      solution_types:  { type: list }
       dpi_categories:  { list_vocab: "3" }
       sdgs:            { list_vocab: "1" }
       sectors:         { list_vocab: "2" }
-      maintainers:     { type: list, list_ref: organizations }
-      deployed_in:     { type: list, list_ref: countries }
+      owners:          { type: list, list_ref: organizations }
+      # Countries the good's applicant SAYS it is deployed in. Self-reported to
+      # the registry and unverified: never cite as evidence of deployment.
+      reported_deployments: { type: list, list_ref: countries }
       standards:       { type: list, list_ref: standards }
       repository:      { type: str }
       website:         { type: str }
@@ -299,11 +305,10 @@ vocabularies:
     - "Piloting"
     - "Planned"
   "5":
-    - "Open AI model"
+    - "Open AI system"
     - "Open content"
     - "Open data"
     - "Open software"
-    - "Open standard"
   "6":
     - "Nominee"
     - "Not assessed"
@@ -348,7 +353,7 @@ rules:
   - id: dpg-licence-declared
     applies_to: [building_blocks]
     when: { field: dpg_status, present: true }
-    require: software_licences
+    require: open_licences
     severity: error
     message: "a DPG indexed without its own licence — record the SPDX id(s) its source declares"
 

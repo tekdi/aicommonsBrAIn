@@ -18,9 +18,27 @@ filled from the first real fetch, not from documentation.
 
 ### Which fields are actually populated
 
+Measured on the API snapshot of 2026-12-01 (`/api/v1/dpgs`, 259 records, all
+status `DPG`).
+
 | Field | Coverage | Usable? |
 |---|---|---|
-| — | not yet measured | — |
+| `openLicense` | 259/259 | yes — ids as declared, some deprecated SPDX forms (`GPL-3.0`) |
+| `sourceURL`, `websiteURL` | 259/259 | yes |
+| `category` | 259/259 | yes — four values, Master 5 |
+| `sdgs` | numbered, maps to Master 1 by number | yes |
+| `ownerName`, `ownerType` | 259/259; 226 distinct names | names yes, after merging variants (FAO appears under two names) |
+| `aliases` | 136/259 | yes |
+| `deploymentCountries` | 240/259; 206 distinct strings | self-reported only; variants and a truncated `Côte d` |
+| `sectors` | 119/259 | no — the registry's own taxonomy, untranslated to COFOG |
+| `expiryDate` | 73/259 | not imported |
+
+### Which fields are polluted, and how
+
+Country names arrive in several spellings for one country (`Czech Republic`,
+`Czechia (Czech Republic)`), sub-national names (`Scotland`), and truncations.
+The seed maps them through an explicit alias table and drops, with a report,
+whatever it cannot map — it never guesses a country.
 
 ### What this source structurally cannot answer
 

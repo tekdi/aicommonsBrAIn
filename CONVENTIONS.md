@@ -62,7 +62,7 @@ must not be cited as. Read it before drawing anything out of an entry.
 Lowercase, hyphenated, from the name. A DPI entry's slug is
 `<country-slug>-<system>` (`kenya-maisha-namba`), because the same name can
 recur across countries. Country slugs are the common English short name
-(`kenya`, `india`).
+(`kenya`, `india`); the ISO 3166 short name is kept in `aliases`.
 
 ## Dates
 
@@ -82,8 +82,9 @@ Every entry carries `licence` and `attribution`.
   relicensed to CC-BY because CC-BY is this brain's default; if the source's
   terms do not allow redistribution, the entry holds facts and a link, not the
   source's text.
-- A building block's own software licence goes in `software_licences`, which
-  is a different thing from the licence of the entry describing it.
+- A building block's own licence goes in `open_licences`, copied exactly as
+  its source declares it, NC and SA licences included. That is a different
+  thing from the licence of the entry describing it.
 
 ## Provenance
 
