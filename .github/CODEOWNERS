@@ -7,8 +7,8 @@
 # Only the files that define the shape of everything else need an owner: a bad
 # schema or vocabulary change is expensive to unpick, and cheap to catch here.
 
-CONVENTIONS.md   @your-org/brain-maintainers
-MASTERS.md       @your-org/brain-maintainers
+CONVENTIONS.md   @parthlawate
+MASTERS.md       @parthlawate
 
 # Note that `staging/` is intentionally absent. Sensed candidates are reviewed
 # by whoever owns the affected entity, in conversation with the skill, not by a

@@ -98,6 +98,9 @@ entities:
       aliases:         { type: list }
       bb_type:         { list_vocab: "5" }
       dpg_status:      { vocab: "6" }
+      # The good's own licence(s), as SPDX ids, exactly as its source declares
+      # them — the fact a reader most needs before reusing it. Distinct from
+      # `licence`, which licenses this entry's text.
       software_licences: { type: list }
       dpi_categories:  { list_vocab: "3" }
       sdgs:            { list_vocab: "1" }
@@ -341,6 +344,13 @@ rules:
     when: { field: credit, equals: "Attributed to a named originator" }
     require: credited_to
     message: "credited to a named originator, but `credited_to` does not say who"
+
+  - id: dpg-licence-declared
+    applies_to: [building_blocks]
+    when: { field: dpg_status, present: true }
+    require: software_licences
+    severity: error
+    message: "a DPG indexed without its own licence — record the SPDX id(s) its source declares"
 
   - id: dpi-status-dated
     applies_to: [dpi]

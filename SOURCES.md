@@ -35,10 +35,11 @@ memory of an API.
 | **Access** | `read` |
 | **Cost** | cheap |
 | **Probe** | Fetch the registry listing; it must return a non-empty list of goods |
-| **Licence** | **Unverified — check the registry's terms before the first seed** |
+| **Licence** | No licence statement for the registry's content (registry page read 2026-12-01; `/terms` and `/legal` return 404). Entries therefore record facts only, in this brain's words, credited "Data: Digital Public Goods Alliance registry" with a link — never the registry's descriptions. |
 
 **Trust for:** `building_blocks` — name, dpg_status, bb_type, sdgs, repository,
-website, software_licences.
+website, and above all `software_licences`, copied exactly as declared (SPDX
+ids). A DPG entry without them fails validation.
 
 **Do not trust for:** maturity, quality, scale of use; deployment countries
 beyond "self-reported by the applicant"; maintainer naming (normalize against
