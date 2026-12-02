@@ -7,6 +7,8 @@ aliases:
 - Sunbird Linguist
 bb_type:
 - Open software
+dpg_status: Not assessed
+dpg_status_as_of: '2026-12-02'
 repository: https://github.com/Sunbird-ALL
 website: https://all.sunbird.org
 licence: CC-BY-4.0

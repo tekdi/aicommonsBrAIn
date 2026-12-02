@@ -6,6 +6,8 @@ aliases:
 - MItra
 bb_type:
 - Open software
+dpg_status: Not assessed
+dpg_status_as_of: '2026-12-02'
 owners:
 - shikshalokam
 repository: https://github.com/ELEVATE-Project/mitra-service
