@@ -349,6 +349,11 @@ vocabularies:
 
 rules:
 
+  - id: licence-undetermined
+    applies_to: [building_blocks]
+    require: open_licences
+    message: "no licence could be determined for this block — it cannot be presented as reusable open source until one is"
+
   - id: dpg-status-dated
     applies_to: [building_blocks]
     when: { field: dpg_status, equals: "Recognised DPG" }
@@ -370,7 +375,7 @@ rules:
 
   - id: dpg-licence-declared
     applies_to: [building_blocks]
-    when: { field: dpg_status, present: true }
+    when: { field: dpg_status, in: ["Recognised DPG", "Nominee"] }
     require: open_licences
     severity: error
     message: "a DPG indexed without its own licence — record the SPDX id(s) its source declares"
