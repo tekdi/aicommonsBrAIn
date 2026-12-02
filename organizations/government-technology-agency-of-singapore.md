@@ -30,4 +30,8 @@ Recorded because a digital public good here names it as owner.
 - [Isomer](../building_blocks/isomer.md)
 - [Oobee](../building_blocks/oobee.md)
 
+**Dpi**
+
+- [Singpass](../dpi/singapore-singpass.md)
+
 <!-- END GENERATED LINKS -->

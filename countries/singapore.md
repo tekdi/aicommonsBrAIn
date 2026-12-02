@@ -59,4 +59,9 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [PayNow](../dpi/singapore-paynow.md)
+- [Singpass](../dpi/singapore-singpass.md)
+
 <!-- END GENERATED LINKS -->

@@ -68,4 +68,13 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Diia](../dpi/ukraine-diia.md)
+- [Trembita](../dpi/ukraine-trembita.md)
+
+**Organizations**
+
+- [Ministry of Digital Transformation of Ukraine](../organizations/ministry-of-digital-transformation-of-ukraine.md)
+
 <!-- END GENERATED LINKS -->

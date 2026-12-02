@@ -49,4 +49,12 @@ last_updated: '2026-12-01'
 - [Wikipedia](../building_blocks/wikipedia.md)
 - [X-Road®](../building_blocks/x-road.md)
 
+**Dpi**
+
+- [Straumurinn](../dpi/iceland-straumurinn.md)
+
+**Organizations**
+
+- [Digital Iceland](../organizations/digital-iceland.md)
+
 <!-- END GENERATED LINKS -->

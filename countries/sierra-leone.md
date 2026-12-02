@@ -64,4 +64,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [National Biometric ID Card and Identity Verification Platform (Sierra Leone)](../dpi/sierra-leone-national-id-card.md)
+
+**Organizations**
+
+- [National Civil Registration Authority (Sierra Leone)](../organizations/national-civil-registration-authority-sierra-leone.md)
+
 <!-- END GENERATED LINKS -->

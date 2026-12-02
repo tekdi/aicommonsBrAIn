@@ -61,4 +61,12 @@ last_updated: '2026-12-01'
 - [Wikipedia](../building_blocks/wikipedia.md)
 - [X-Road®](../building_blocks/x-road.md)
 
+**Dpi**
+
+- [Suomi.fi Data Exchange Layer](../dpi/finland-suomi-fi-data-exchange-layer.md)
+
+**Organizations**
+
+- [Digital and Population Data Services Agency (Finland)](../organizations/digital-and-population-data-services-agency.md)
+
 <!-- END GENERATED LINKS -->

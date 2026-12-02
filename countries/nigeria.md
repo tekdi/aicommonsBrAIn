@@ -81,4 +81,14 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [National Identification Number (NIN)](../dpi/nigeria-national-identification-number.md)
+- [NIBSS Instant Payment (NIP)](../dpi/nigeria-nibss-instant-payment.md)
+
+**Organizations**
+
+- [National Identity Management Commission](../organizations/national-identity-management-commission.md)
+- [Nigeria Inter-Bank Settlement System Plc](../organizations/nigeria-inter-bank-settlement-system.md)
+
 <!-- END GENERATED LINKS -->

@@ -50,4 +50,8 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Bhutan National Digital Identity](../dpi/bhutan-ndi.md)
+
 <!-- END GENERATED LINKS -->

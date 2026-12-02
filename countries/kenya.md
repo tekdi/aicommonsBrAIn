@@ -96,4 +96,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Maisha Namba](../dpi/kenya-maisha-namba.md)
+
+**Organizations**
+
+- [National Registration Bureau (Kenya)](../organizations/national-registration-bureau-kenya.md)
+
 <!-- END GENERATED LINKS -->

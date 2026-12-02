@@ -67,4 +67,13 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Digital ID (Rwanda)](../dpi/rwanda-digital-id.md)
+- [National Identity Card (Rwanda)](../dpi/rwanda-national-identity-card.md)
+
+**Organizations**
+
+- [National Identification Agency (Rwanda)](../organizations/national-identification-agency-rwanda.md)
+
 <!-- END GENERATED LINKS -->

@@ -64,4 +64,13 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [National ID (Malawi)](../dpi/malawi-national-id.md)
+- [Nzika Wallet](../dpi/malawi-nzika-wallet.md)
+
+**Organizations**
+
+- [National Registration Bureau (Malawi)](../organizations/national-registration-bureau-malawi.md)
+
 <!-- END GENERATED LINKS -->

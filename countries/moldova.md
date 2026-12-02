@@ -51,4 +51,13 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [MConnect](../dpi/moldova-mconnect.md)
+- [MPay](../dpi/moldova-mpay.md)
+
+**Organizations**
+
+- [E-Governance Agency (Moldova)](../organizations/e-governance-agency-moldova.md)
+
 <!-- END GENERATED LINKS -->

@@ -30,4 +30,8 @@ Recorded because a digital public good here names it as owner.
 - [Rural Environmental Registry Data Sharing Platform](../building_blocks/rer-dsp-rural-environmental-registry-data-sharing-platform.md)
 - [Rural Environmental Registry Registration Module](../building_blocks/rural-environmental-registry-registration-module.md)
 
+**Dpi**
+
+- [Conta gov.br](../dpi/brazil-gov-br.md)
+
 <!-- END GENERATED LINKS -->

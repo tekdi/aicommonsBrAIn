@@ -31,4 +31,12 @@ last_updated: '2026-12-01'
 - [OpenELIS Global](../building_blocks/openelis-global.md)
 - [Pix](../building_blocks/pix.md)
 
+**Dpi**
+
+- [Carte Nationale d'Identité (Côte d'Ivoire)](../dpi/cote-d-ivoire-carte-nationale-d-identite.md)
+
+**Organizations**
+
+- [Office National de l'Etat Civil et de l'Identification](../organizations/office-national-de-l-etat-civil-et-de-l-identification.md)
+
 <!-- END GENERATED LINKS -->

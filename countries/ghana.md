@@ -67,4 +67,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Ghana Card](../dpi/ghana-ghana-card.md)
+
+**Organizations**
+
+- [National Identification Authority (Ghana)](../organizations/national-identification-authority-ghana.md)
+
 <!-- END GENERATED LINKS -->

@@ -65,4 +65,12 @@ last_updated: '2026-12-01'
 - [Wikipedia](../building_blocks/wikipedia.md)
 - [X-Road®](../building_blocks/x-road.md)
 
+**Dpi**
+
+- [VNeID](../dpi/vietnam-vneid.md)
+
+**Organizations**
+
+- [Ministry of Public Security (Viet Nam)](../organizations/ministry-of-public-security-viet-nam.md)
+
 <!-- END GENERATED LINKS -->

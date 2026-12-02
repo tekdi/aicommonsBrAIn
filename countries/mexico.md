@@ -71,4 +71,12 @@ last_updated: '2026-12-01'
 - [Wikipedia](../building_blocks/wikipedia.md)
 - [X-Road®](../building_blocks/x-road.md)
 
+**Dpi**
+
+- [SPEI](../dpi/mexico-spei.md)
+
+**Organizations**
+
+- [Banco de México](../organizations/banco-de-mexico.md)
+
 <!-- END GENERATED LINKS -->

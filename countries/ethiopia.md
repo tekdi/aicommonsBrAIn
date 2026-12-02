@@ -76,4 +76,12 @@ last_updated: '2026-12-01'
 - [Wikipedia](../building_blocks/wikipedia.md)
 - [X-Road®](../building_blocks/x-road.md)
 
+**Dpi**
+
+- [Fayda](../dpi/ethiopia-fayda.md)
+
+**Organizations**
+
+- [National ID Program (Ethiopia)](../organizations/national-id-program-ethiopia.md)
+
 <!-- END GENERATED LINKS -->

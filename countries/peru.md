@@ -65,4 +65,14 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [DNI electrónico 3.0](../dpi/peru-dnie.md)
+- [Plataforma de Interoperabilidad del Estado (PIDE)](../dpi/peru-pide.md)
+
+**Organizations**
+
+- [Registro Nacional de Identificación y Estado Civil (Peru)](../organizations/registro-nacional-de-identificacion-y-estado-civil.md)
+- [Secretaría de Gobierno y Transformación Digital (Peru)](../organizations/secretaria-de-gobierno-y-transformacion-digital-peru.md)
+
 <!-- END GENERATED LINKS -->

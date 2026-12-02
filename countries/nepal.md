@@ -72,4 +72,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [connectIPS](../dpi/nepal-connectips.md)
+
+**Organizations**
+
+- [Nepal Clearing House Limited](../organizations/nepal-clearing-house-limited.md)
+
 <!-- END GENERATED LINKS -->

@@ -54,4 +54,13 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Government Service Bus (GSB)](../dpi/united-arab-emirates-government-service-bus.md)
+- [UAE Pass](../dpi/united-arab-emirates-uae-pass.md)
+
+**Organizations**
+
+- [Telecommunications and Digital Government Regulatory Authority (UAE)](../organizations/telecommunications-and-digital-government-regulatory-authority.md)
+
 <!-- END GENERATED LINKS -->

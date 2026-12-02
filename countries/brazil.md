@@ -83,4 +83,13 @@ last_updated: '2026-12-01'
 - [Wikipedia](../building_blocks/wikipedia.md)
 - [X-Road®](../building_blocks/x-road.md)
 
+**Dpi**
+
+- [Conta gov.br](../dpi/brazil-gov-br.md)
+- [Pix](../dpi/brazil-pix.md)
+
+**Organizations**
+
+- [Banco Central do Brasil](../organizations/banco-central-do-brasil.md)
+
 <!-- END GENERATED LINKS -->

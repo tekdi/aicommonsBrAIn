@@ -75,4 +75,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [PayShap](../dpi/south-africa-payshap.md)
+
+**Organizations**
+
+- [BankservAfrica](../organizations/bankservafrica.md)
+
 <!-- END GENERATED LINKS -->

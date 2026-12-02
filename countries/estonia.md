@@ -51,4 +51,13 @@ last_updated: '2026-12-01'
 - [Wikipedia](../building_blocks/wikipedia.md)
 - [X-Road®](../building_blocks/x-road.md)
 
+**Dpi**
+
+- [Estonian electronic identity (eID)](../dpi/estonia-eid.md)
+- [X-tee](../dpi/estonia-x-tee.md)
+
+**Organizations**
+
+- [Information System Authority (Estonia)](../organizations/information-system-authority-estonia.md)
+
 <!-- END GENERATED LINKS -->

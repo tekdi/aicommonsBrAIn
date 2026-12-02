@@ -43,4 +43,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Favara](../dpi/maldives-favara.md)
+
+**Organizations**
+
+- [Maldives Monetary Authority](../organizations/maldives-monetary-authority.md)
+
 <!-- END GENERATED LINKS -->

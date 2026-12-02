@@ -59,4 +59,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Sanad](../dpi/jordan-sanad.md)
+
+**Organizations**
+
+- [Ministry of Digital Economy and Entrepreneurship (Jordan)](../organizations/ministry-of-digital-economy-and-entrepreneurship-jordan.md)
+
 <!-- END GENERATED LINKS -->

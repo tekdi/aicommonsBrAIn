@@ -55,4 +55,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [DuitNow](../dpi/malaysia-duitnow.md)
+
+**Organizations**
+
+- [Payments Network Malaysia](../organizations/payments-network-malaysia.md)
+
 <!-- END GENERATED LINKS -->

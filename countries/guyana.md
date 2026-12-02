@@ -47,4 +47,8 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [CoWIN (Guyana)](../dpi/guyana-cowin.md)
+
 <!-- END GENERATED LINKS -->

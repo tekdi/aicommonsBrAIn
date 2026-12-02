@@ -84,4 +84,12 @@ last_updated: '2026-12-01'
 - [Wikirate Data](../building_blocks/wikirateorg.md)
 - [Zamba](../building_blocks/zamba.md)
 
+**Dpi**
+
+- [GOV.UK One Login](../dpi/united-kingdom-govuk-one-login.md)
+
+**Organizations**
+
+- [Government Digital Service (United Kingdom)](../organizations/government-digital-service.md)
+
 <!-- END GENERATED LINKS -->

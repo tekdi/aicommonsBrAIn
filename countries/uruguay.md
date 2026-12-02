@@ -57,4 +57,13 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [ID Uruguay](../dpi/uruguay-id-uruguay.md)
+- [Plataforma de Interoperabilidad (PDI)](../dpi/uruguay-plataforma-de-interoperabilidad.md)
+
+**Organizations**
+
+- [Agesic (Uruguay)](../organizations/agesic.md)
+
 <!-- END GENERATED LINKS -->

@@ -52,4 +52,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [SevisPass](../dpi/papua-new-guinea-sevispass.md)
+
+**Organizations**
+
+- [Department of Information and Communications Technology (Papua New Guinea)](../organizations/department-of-information-and-communications-technology-papua-new-guinea.md)
+
 <!-- END GENERATED LINKS -->

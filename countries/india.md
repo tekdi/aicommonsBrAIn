@@ -118,4 +118,19 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Aadhaar](../dpi/india-aadhaar.md)
+- [Account Aggregator framework](../dpi/india-account-aggregator.md)
+- [DigiLocker](../dpi/india-digilocker.md)
+- [Open Network for Digital Commerce](../dpi/india-ondc.md)
+- [Unified Payments Interface](../dpi/india-upi.md)
+
+**Organizations**
+
+- [National e-Governance Division](../organizations/national-e-governance-division.md)
+- [National Payments Corporation of India](../organizations/national-payments-corporation-of-india.md)
+- [Open Network for Digital Commerce](../organizations/open-network-for-digital-commerce.md)
+- [Unique Identification Authority of India](../organizations/unique-identification-authority-of-india.md)
+
 <!-- END GENERATED LINKS -->

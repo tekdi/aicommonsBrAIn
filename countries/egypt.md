@@ -55,4 +55,8 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [InstaPay](../dpi/egypt-instapay.md)
+
 <!-- END GENERATED LINKS -->

@@ -74,4 +74,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Philippine Identification System](../dpi/philippines-philsys.md)
+
+**Organizations**
+
+- [Philippine Statistics Authority](../organizations/philippine-statistics-authority.md)
+
 <!-- END GENERATED LINKS -->

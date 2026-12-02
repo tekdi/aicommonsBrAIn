@@ -121,4 +121,10 @@ Recognition means the good met the DPG Standard when assessed — it is not a st
 - [Spain](../countries/spain.md)
 - [Vietnam](../countries/vietnam.md)
 
+**Dpi**
+
+- [X-tee](../dpi/estonia-x-tee.md)
+- [Suomi.fi Data Exchange Layer](../dpi/finland-suomi-fi-data-exchange-layer.md)
+- [Straumurinn](../dpi/iceland-straumurinn.md)
+
 <!-- END GENERATED LINKS -->

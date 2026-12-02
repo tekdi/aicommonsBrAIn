@@ -75,4 +75,12 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [National ID (Tanzania)](../dpi/tanzania-national-id.md)
+
+**Organizations**
+
+- [National Identification Authority (Tanzania)](../organizations/national-identification-authority-tanzania.md)
+
 <!-- END GENERATED LINKS -->

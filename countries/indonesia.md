@@ -73,4 +73,14 @@ last_updated: '2026-12-01'
 - [Wikidata](../building_blocks/wikidata.md)
 - [Wikipedia](../building_blocks/wikipedia.md)
 
+**Dpi**
+
+- [Identitas Kependudukan Digital](../dpi/indonesia-ikd.md)
+- [QRIS](../dpi/indonesia-qris.md)
+
+**Organizations**
+
+- [Bank Indonesia](../organizations/bank-indonesia.md)
+- [Directorate General of Population and Civil Registration, Ministry of Home Affairs (Indonesia)](../organizations/directorate-general-of-population-and-civil-registration-indonesia.md)
+
 <!-- END GENERATED LINKS -->
