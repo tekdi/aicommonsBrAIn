@@ -9,8 +9,10 @@ aliases:
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-10-07'
+dpg_decision_date: '2026-10-07'
+dpg_expiry: '2027-10-07'
 open_licences:
 - Apache-2.0
 - MIT
@@ -53,30 +55,38 @@ reported_deployments:
 - sweden
 repository: https://github.com/eurosky-social/eurosky-portal
 website: https://eurosky.tech/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/eurosky-identity-platform
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0094184
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Eurosky Identity Platform
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good (recognition expires 2027-10-07 per the registry), open software.
+
+## Description
+
+> Sovereign, EU-hosted identity and data hosting for the AT Protocol: a Personal Data Server that holds each user's account and data, plus Portal, the account-creation and management interface. One account works across hundreds of apps and can move to any provider.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/eurosky-identity-platform>
 - Source: <https://github.com/eurosky-social/eurosky-portal>
 - Website: <https://eurosky.tech/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

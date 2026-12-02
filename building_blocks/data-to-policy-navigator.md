@@ -5,8 +5,9 @@ schema_version: 1
 bb_type:
 - Open content
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2024-05-13'
+dpg_decision_date: '2024-05-13'
 open_licences:
 - CC-BY-NC-SA-3.0
 solution_types:
@@ -20,30 +21,38 @@ reported_deployments:
 - united-states
 repository: https://www.datatopolicy.org/
 website: https://www.datatopolicy.org/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/data-to-policy-navigator
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0090904
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Data to Policy Navigator
 
-A digital public good listed in the DPG registry (open content).
+A recognised Digital Public Good, open content.
+
+## Description
+
+> The Data to Policy Navigator is designed to assist government executives and policymakers in grasping the fundamentals of data-driven decision-making. It provides a step-by-step guide and a range of practical examples from across the globe on how to integrate data into policy.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/data-to-policy-navigator>
 - Source: <https://www.datatopolicy.org/>
 - Website: <https://www.datatopolicy.org/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

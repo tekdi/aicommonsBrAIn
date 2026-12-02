@@ -7,8 +7,9 @@ aliases:
 bb_type:
 - Open data
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2025-05-12'
+dpg_decision_date: '2025-05-12'
 open_licences:
 - ODbL-1.0
 solution_types:
@@ -22,30 +23,38 @@ reported_deployments:
 - united-states
 repository: https://github.com/t18d/attested-conjectures
 website: https://t18d.github.io/attested-conjectures/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/database-of-greek-and-latin-conjectural-emendations-attested-in-mss
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0091597
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Database of Greek and Latin Conjectural Emendations Attested in MSS
 
-A digital public good listed in the DPG registry (open data).
+A recognised Digital Public Good, open data.
+
+## Description
+
+> An open-source, collaborative database of all the known, independent conjectural emendations for Ancient Greek and Latin texts that were subsequently also discovered in a manuscript.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/database-of-greek-and-latin-conjectural-emendations-attested-in-mss>
 - Source: <https://github.com/t18d/attested-conjectures>
 - Website: <https://t18d.github.io/attested-conjectures/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

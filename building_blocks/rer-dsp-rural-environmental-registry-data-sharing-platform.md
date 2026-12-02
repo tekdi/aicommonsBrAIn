@@ -9,8 +9,10 @@ aliases:
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-11-05'
+dpg_decision_date: '2026-11-05'
+dpg_expiry: '2027-11-05'
 open_licences:
 - GPL-3.0
 solution_types:
@@ -27,30 +29,38 @@ reported_deployments:
 - brazil
 repository: https://github.com/Rural-Environmental-Registry/rer-dsp-core
 website: https://dsp.dataprev.gov.br/dsp/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/rer-dsp-rural-environmental-registry-data-sharing-platform
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0094306
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Rural Environmental Registry Data Sharing Platform
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good (recognition expires 2027-11-05 per the registry), open software.
+
+## Description
+
+> A RER module that enables governments and organizations to securely share geospatial data, including land and environmental data, through interactive maps, indicators, territorial filters and downloads, supporting transparency, informed decisions and environmental action.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/rer-dsp-rural-environmental-registry-data-sharing-platform>
 - Source: <https://github.com/Rural-Environmental-Registry/rer-dsp-core>
 - Website: <https://dsp.dataprev.gov.br/dsp/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

@@ -8,8 +8,10 @@ aliases:
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-01-20'
+dpg_decision_date: '2026-01-20'
+dpg_expiry: '2027-01-20'
 open_licences:
 - Apache-2.0
 solution_types:
@@ -27,30 +29,38 @@ reported_deployments:
 - norway
 repository: https://github.com/Informasjonsforvaltning/fdk-portal
 website: https://data.norge.no
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/data-norge
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0091996
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Data Norge
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good (recognition expires 2027-01-20 per the registry), open software.
+
+## Description
+
+> Data.norge.no provides a comprehensive overview of datasets, concepts, APIs, information models, services, and events in the public sector, including protected data. It helps you discover, assess, and make use of data.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/data-norge>
 - Source: <https://github.com/Informasjonsforvaltning/fdk-portal>
 - Website: <https://data.norge.no>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

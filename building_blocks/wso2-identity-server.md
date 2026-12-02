@@ -7,8 +7,10 @@ aliases:
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-01-13'
+dpg_decision_date: '2026-01-13'
+dpg_expiry: '2027-01-13'
 open_licences:
 - Apache-2.0
 solution_types:
@@ -23,30 +25,38 @@ owners:
 - wso2-llc
 repository: https://github.com/wso2/product-is
 website: https://wso2.com/identity-server
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/wso2-identity-server
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0092082
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # WSO2 Identity Server
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good (recognition expires 2027-01-13 per the registry), open software.
+
+## Description
+
+> WSO2 Identity Server is an open-source Identity and Access Management (IAM) solution supporting secure authentication, identity federation, and user management via open standards such as OAuth2, OpenID Connect, SAML, SCIM 2.0, and FIDO2.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/wso2-identity-server>
 - Source: <https://github.com/wso2/product-is>
 - Website: <https://wso2.com/identity-server>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

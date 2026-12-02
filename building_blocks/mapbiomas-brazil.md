@@ -5,8 +5,9 @@ schema_version: 1
 bb_type:
 - Open data
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2025-09-26'
+dpg_decision_date: '2025-09-26'
 open_licences:
 - CC-BY-4.0
 solution_types:
@@ -35,30 +36,38 @@ reported_deployments:
 - venezuela
 repository: https://plataforma.brasil.mapbiomas.org
 website: https://brasil.mapbiomas.org
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/mapbiomas-brazil
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0092635
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # MapBiomas Brazil
 
-A digital public good listed in the DPG registry (open data).
+A recognised Digital Public Good, open data.
+
+## Description
+
+> MapBiomas is a collaborative initiative that serves as a crucial open data platform providing detailed annual maps of land-cover and land-use changes of biomes to support and advance sustainable management and conservation of natural resources in different countries.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/mapbiomas-brazil>
 - Source: <https://plataforma.brasil.mapbiomas.org>
 - Website: <https://brasil.mapbiomas.org>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

@@ -7,8 +7,10 @@ aliases:
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-05-14'
+dpg_decision_date: '2026-05-14'
+dpg_expiry: '2027-05-14'
 open_licences:
 - MPL-2.0
 solution_types:
@@ -33,30 +35,38 @@ reported_deployments:
 - united-states
 repository: https://github.com/ozone-his
 website: https://www.ozone-his.com
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/ozone-his
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0091909
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Ozone
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good (recognition expires 2027-05-14 per the registry), open software.
+
+## Description
+
+> Ozone is a growing ecosystem of digital health apps (EMR, billing, pharmacy, lab, imaging, etc.) exchanging FHIR-based data to instantly build secure health information systems—with real-time analytics for actionable insights.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/ozone-his>
 - Source: <https://github.com/ozone-his>
 - Website: <https://www.ozone-his.com>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

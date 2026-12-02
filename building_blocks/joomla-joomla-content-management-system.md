@@ -7,8 +7,9 @@ aliases:
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2025-10-27'
+dpg_decision_date: '2025-10-27'
 open_licences:
 - GPL-2.0
 solution_types:
@@ -22,30 +23,38 @@ owners:
 - open-source-matters-inc
 repository: https://github.com/joomla/joomla-cms
 website: https://www.joomla.org/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/joomla-joomla-content-management-system
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0092292
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Joomla CMS
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good, open software.
+
+## Description
+
+> Joomla is a free, open‑source content management system (CMS) for building and running websites and web applications. It includes robust access control, content workflows, multilingual support, an extensible API, and built‑in privacy and security tooling.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/joomla-joomla-content-management-system>
 - Source: <https://github.com/joomla/joomla-cms>
 - Website: <https://www.joomla.org/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

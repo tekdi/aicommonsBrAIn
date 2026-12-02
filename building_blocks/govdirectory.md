@@ -7,8 +7,10 @@ aliases:
 bb_type:
 - Open data
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2022-09-12'
+dpg_decision_date: '2026-06-30'
+dpg_expiry: '2027-06-30'
 open_licences:
 - CC0-1.0
 solution_types:
@@ -58,30 +60,38 @@ reported_deployments:
 - uruguay
 repository: https://govdirectory.org/countries/
 website: https://govdirectory.org
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/govdirectory
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0090043
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Govdirectory
 
-A digital public good listed in the DPG registry (open data).
+A recognised Digital Public Good (recognition expires 2027-06-30 per the registry), open data.
+
+## Description
+
+> A crowdsourced and fact-checked directory of official governmental online accounts and services. The easiest way to contact your government.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/govdirectory>
 - Source: <https://govdirectory.org/countries/>
 - Website: <https://govdirectory.org>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

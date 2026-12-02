@@ -7,8 +7,9 @@ aliases:
 bb_type:
 - Open data
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2023-11-27'
+dpg_decision_date: '2025-01-09'
 open_licences:
 - ODbL-1.0
 solution_types:
@@ -209,30 +210,38 @@ reported_deployments:
 - zimbabwe
 repository: https://wiki.osmfoundation.org/wiki/How_To_Get_OpenStreetMap_Data
 website: https://www.openstreetmap.org
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/openstreetmap
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0090526
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # OpenStreetMap
 
-A digital public good listed in the DPG registry (open data).
+A recognised Digital Public Good, open data.
+
+## Description
+
+> OpenStreetMap is an initiative to create and provide free geographic data, such as street maps, to anyone. The OpenStreetMap Foundation (OSMF) is dedicated to encouraging the growth, development, and distribution of free geospatial data and to providing geospatial data for anyone to use and share.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/openstreetmap>
 - Source: <https://wiki.osmfoundation.org/wiki/How_To_Get_OpenStreetMap_Data>
 - Website: <https://www.openstreetmap.org>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

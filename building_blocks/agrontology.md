@@ -5,8 +5,9 @@ schema_version: 1
 bb_type:
 - Open data
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2024-03-04'
+dpg_decision_date: '2025-04-14'
 open_licences:
 - CC-BY-4.0
 solution_types:
@@ -25,30 +26,38 @@ reported_deployments:
 - italy
 repository: http://aims.fao.org/aos/agrontology
 website: https://aims.fao.org/agrontology
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/agrontology
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0090967
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Agrontology
 
-A digital public good listed in the DPG registry (open data).
+A recognised Digital Public Good, open data.
+
+## Description
+
+> Agrontology is a description vocabulary defined in the Web Ontology Language (OWL), providing a set of domain-specific properties for agri-food concepts. It is used, for instance, in the AGROVOC thesaurus by FAO to express domain-specific relations between concepts.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/agrontology>
 - Source: <http://aims.fao.org/aos/agrontology>
 - Website: <https://aims.fao.org/agrontology>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

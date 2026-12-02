@@ -7,8 +7,10 @@ aliases:
 bb_type:
 - Open content
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2023-02-20'
+dpg_decision_date: '2026-08-11'
+dpg_expiry: '2027-08-11'
 open_licences:
 - CC-BY-SA-4.0
 solution_types:
@@ -24,30 +26,38 @@ reported_deployments:
 - austria
 repository: https://iap.unido.org
 website: https://iap.unido.org
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/unido-industrial-analytics-platform
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0090318
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # UNIDO Industrial Analytics Platform
 
-A digital public good listed in the DPG registry (open content).
+A recognised Digital Public Good (recognition expires 2027-08-11 per the registry), open content.
+
+## Description
+
+> UNIDO's IAP is a data-driven knowledge platform that advances evidence-based policy dialogue, fosters thought leadership and connects global communities to share knowledge and practice in the field of industrial development.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/unido-industrial-analytics-platform>
 - Source: <https://iap.unido.org>
 - Website: <https://iap.unido.org>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

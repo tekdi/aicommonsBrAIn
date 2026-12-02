@@ -5,8 +5,9 @@ schema_version: 1
 bb_type:
 - Open data
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2024-01-13'
+dpg_decision_date: '2025-01-09'
 open_licences:
 - CC0-1.0
 solution_types:
@@ -20,30 +21,38 @@ reported_deployments:
 - united-states
 repository: https://app.crosscut.io/catchment-jobs?demo=true
 website: https://crosscut.io
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/crosscut
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0090906
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Crosscut
 
-A digital public good listed in the DPG registry (open data).
+A recognised Digital Public Good, open data.
+
+## Description
+
+> The Crosscut App lets users access open data including catchment area maps, microplan tables that estimate population, and supply plan tables that can be used to plan Global Health campaigns.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/crosscut>
 - Source: <https://app.crosscut.io/catchment-jobs?demo=true>
 - Website: <https://crosscut.io>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

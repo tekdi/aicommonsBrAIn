@@ -7,8 +7,10 @@ aliases:
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-04-28'
+dpg_decision_date: '2026-04-28'
+dpg_expiry: '2027-04-28'
 open_licences:
 - GPL-3.0
 solution_types:
@@ -27,30 +29,38 @@ reported_deployments:
 - uganda
 repository: https://github.com/BITZ-IT-Consulting-LTD/openchsai
 website: https://openchs.com/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/openchs
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0092407
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # OpenCHS
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good (recognition expires 2027-04-28 per the registry), open software.
+
+## Description
+
+> OpenCHS is an open-source, multilingual helpline & case management platform that supports governments and NGOs to deliver 24/7 protection, counseling, and referral services, with AI-powered insights for child protection and social services.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/openchs>
 - Source: <https://github.com/BITZ-IT-Consulting-LTD/openchsai>
 - Website: <https://openchs.com/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

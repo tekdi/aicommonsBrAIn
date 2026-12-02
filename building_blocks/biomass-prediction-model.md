@@ -7,8 +7,10 @@ aliases:
 bb_type:
 - Open AI system
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-09-01'
+dpg_decision_date: '2026-09-01'
+dpg_expiry: '2027-09-01'
 open_licences:
 - CC-BY-4.0
 - MIT
@@ -28,30 +30,38 @@ reported_deployments:
 - senegal
 repository: https://huggingface.co/vertify/biomass-model
 website: https://felt.com/embed/map/Goa-Biomass-DL-Estimation-P9AL0V5AwRD9BDpHIijjlO3C?loc=15.3875,74.0447,10.24z
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/biomass-prediction-model
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0092892
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Biomass Prediction Model
 
-A digital public good listed in the DPG registry (open ai system).
+A recognised Digital Public Good (recognition expires 2027-09-01 per the registry), open ai system.
+
+## Description
+
+> The vertify Biomass Prediction Model uses multispectral satellite imagery to predict forest Above-Ground Biomass, providing accurate, verifiable carbon-stock data. It supports climate action, sustainable forest management, monitoring to detect land-use change and deforestation.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/biomass-prediction-model>
 - Source: <https://huggingface.co/vertify/biomass-model>
 - Website: <https://felt.com/embed/map/Goa-Biomass-DL-Estimation-P9AL0V5AwRD9BDpHIijjlO3C?loc=15.3875,74.0447,10.24z>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

@@ -7,8 +7,9 @@ aliases:
 bb_type:
 - Open data
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2025-07-28'
+dpg_decision_date: '2025-07-28'
 open_licences:
 - CC-BY-4.0
 solution_types:
@@ -22,30 +23,38 @@ reported_deployments:
 - italy
 repository: https://fpma.fao.org/
 website: https://fpma.fao.org/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/food-price-monitoring-and-analysis-fpma-tool
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0091790
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Food Price Monitoring and Analysis Tool
 
-A digital public good listed in the DPG registry (open data).
+A recognised Digital Public Good, open data.
+
+## Description
+
+> The FPMA is a web-based platform developed by FAO to facilitate the monitoring, analysis, and dissemination of food price data. As of December 2024, the database includes over 2700 monthly domestic price series covering 130 countries and 87 international price series.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/food-price-monitoring-and-analysis-fpma-tool>
 - Source: <https://fpma.fao.org/>
 - Website: <https://fpma.fao.org/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

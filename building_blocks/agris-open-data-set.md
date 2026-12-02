@@ -7,8 +7,9 @@ aliases:
 bb_type:
 - Open data
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2025-01-10'
+dpg_decision_date: '2025-01-10'
 open_licences:
 - CC-BY-4.0
 solution_types:
@@ -24,30 +25,38 @@ reported_deployments:
 - italy
 repository: https://data.apps.fao.org/catalog/dcat/agris
 website: http://www.fao.org/agris/agris-ods
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/agris-open-data-set
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0091566
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # AGRIS Open Data Set
 
-A digital public good listed in the DPG registry (open data).
+A recognised Digital Public Good, open data.
+
+## Description
+
+> The AGRIS Open Data Set is the Open Data serialization of a big subset of the AGRIS database by FAO, one of the most comprehensive catalogs of food and agricultural scientific literature providing free access to more than 13,000,000 bibliographic records in more than 100 languages.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/agris-open-data-set>
 - Source: <https://data.apps.fao.org/catalog/dcat/agris>
 - Website: <http://www.fao.org/agris/agris-ods>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

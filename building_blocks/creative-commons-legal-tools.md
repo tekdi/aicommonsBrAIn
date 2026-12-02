@@ -10,8 +10,10 @@ aliases:
 bb_type:
 - Open content
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2024-08-19'
+dpg_decision_date: '2026-06-24'
+dpg_expiry: '2027-06-24'
 open_licences:
 - CC-BY-4.0
 - CC0-1.0
@@ -166,30 +168,38 @@ reported_deployments:
 - zimbabwe
 repository: https://github.com/creativecommons/cc-legal-tools-app/
 website: https://creativecommons.org/share-your-work/cclicenses/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/creative-commons-legal-tools
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0091413
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # Creative Commons Legal Tools
 
-A digital public good listed in the DPG registry (open content).
+A recognised Digital Public Good (recognition expires 2027-06-24 per the registry), open content.
+
+## Description
+
+> CC legal tools enable the sharing and use of DPGs via standard, international open copyright licenses. CC stewards its open licenses and public domain tools to give every person and organization in the world a free, simple way to share their work in the commons.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/creative-commons-legal-tools>
 - Source: <https://github.com/creativecommons/cc-legal-tools-app/>
 - Website: <https://creativecommons.org/share-your-work/cclicenses/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

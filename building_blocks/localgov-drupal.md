@@ -5,8 +5,10 @@ schema_version: 1
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-09-08'
+dpg_decision_date: '2026-09-08'
+dpg_expiry: '2027-09-08'
 open_licences:
 - GPL-2.0
 solution_types:
@@ -22,30 +24,38 @@ reported_deployments:
 - united-kingdom
 repository: https://git.drupalcode.org/project/localgov
 website: https://localgovdrupal.org/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/localgov-drupal
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0090666
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # LocalGov Drupal
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good (recognition expires 2027-09-08 per the registry), open software.
+
+## Description
+
+> LocalGov Drupal is an open source content management system, built on Drupal, optimised for use by public sector organisations for their public facing corporate websites.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/localgov-drupal>
 - Source: <https://git.drupalcode.org/project/localgov>
 - Website: <https://localgovdrupal.org/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

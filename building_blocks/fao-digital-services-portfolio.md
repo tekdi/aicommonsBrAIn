@@ -10,8 +10,10 @@ aliases:
 bb_type:
 - Open content
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2022-12-18'
+dpg_decision_date: '2026-08-07'
+dpg_expiry: '2027-08-07'
 open_licences:
 - CC-BY-4.0
 solution_types:
@@ -41,30 +43,38 @@ reported_deployments:
 - venezuela
 repository: https://digital.apps.fao.org
 website: https://digital.apps.fao.org
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/fao-digital-services-portfolio
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0090029
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # FAO Digital Services Portfolio
 
-A digital public good listed in the DPG registry (open content).
+A recognised Digital Public Good (recognition expires 2027-08-07 per the registry), open content.
+
+## Description
+
+> FAO Digital Services Portfolio offers access to useful data, information, maps, and statistics on food and agriculture to achieve food security. AgriMarketplace - gives farmers the opportunity to know the approximate prices of each product in the surrounding markets, as well as the routes to reach them. E-Nutrifood - provides users with information on farm production and conservation techniques, as well as on their value and nutritional value. Livestock - provides real-time information on the control of animal diseases and epidemics and gives advice on how to optimize livestock feed. Weather and Crop Calendar - offers reliable weather forecasts, combined with an alert system that allows users to adjust their schedule and production activities based on meteorological data.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/fao-digital-services-portfolio>
 - Source: <https://digital.apps.fao.org>
 - Website: <https://digital.apps.fao.org>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 

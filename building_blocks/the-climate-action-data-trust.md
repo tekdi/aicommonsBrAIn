@@ -7,8 +7,10 @@ aliases:
 bb_type:
 - Open software
 dpg_status: Recognised DPG
-dpg_status_as_of: '2026-12-01'
+dpg_status_as_of: '2026-12-02'
 dpg_since: '2026-07-14'
+dpg_decision_date: '2026-07-14'
+dpg_expiry: '2027-07-14'
 open_licences:
 - Apache-2.0
 solution_types:
@@ -30,30 +32,38 @@ reported_deployments:
 - united-states
 repository: https://github.com/Chia-Network/cadt
 website: https://climateactiondata.org/
-licence: CC-BY-4.0
+licence: Source terms unstated
 attribution: 'AI Commons coalition brain. Data: Digital Public Goods Alliance registry (app.digitalpublicgoods.net)'
 sources:
 - source: dpg_registry
   method: public
   ref: https://app.digitalpublicgoods.net/r/the-climate-action-data-trust
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 external_refs:
 - store: dpg_registry
   id: GID0093201
-  verified: '2026-12-01'
+  verified: '2026-12-02'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 ---
 
 # The Climate Action Data Trust
 
-A digital public good listed in the DPG registry (open software).
+A recognised Digital Public Good (recognition expires 2027-07-14 per the registry), open software.
+
+## Description
+
+> The CAD Trust is digital, decentralised public data infrastructure which helps harmonise and improve access to data on carbon credits issued by crediting programs, governments, and international mechanisms to support transparent accounting under the Paris Agreement.
+
+— from the DPG registry, reproduced with attribution.
+
+## Links
 
 - Registry entry: <https://app.digitalpublicgoods.net/r/the-climate-action-data-trust>
 - Source: <https://github.com/Chia-Network/cadt>
 - Website: <https://climateactiondata.org/>
 
-This entry records facts from the registry; the registry entry has the good's own description. Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
+Recognition means the good met the DPG Standard when assessed — it is not a statement about quality, maturity or fitness for any context. Countries under `reported_deployments` are self-reported by the applicant and unverified.
 
 ---
 
