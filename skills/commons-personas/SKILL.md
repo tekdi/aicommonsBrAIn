@@ -10,6 +10,10 @@ description: >
   next step. Second step of a four-skill journey: grounded in the output of
   commons-discovery, and leads on to commons-human-centred-design and then
   commons-product-first.
+license: CC-BY-4.0
+metadata:
+  author: Tekdi Technologies
+  attribution: "Tekdi Technologies — a lightweight skill built on Tekdi's frameworks, CC-BY-4.0"
 ---
 
 # Commons personas
@@ -145,3 +149,7 @@ building blocks, digital public goods (DPGs), digital public infrastructure
 
 The framework is CC-BY-4.0: credit "AI Commons coalition brain" when its
 content is reused.
+
+---
+
+*By Tekdi Technologies. Published under CC-BY-4.0 — reuse with credit to Tekdi Technologies.*

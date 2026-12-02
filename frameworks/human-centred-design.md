@@ -16,7 +16,7 @@ related_frameworks:
   - persona-analysis
   - product-first-sustainable-open-source
 licence: CC-BY-4.0
-attribution: "AI Commons coalition brain. Written for this brain from common human-centred design practice; free to reuse under CC-BY-4.0 with credit."
+attribution: "Tekdi Technologies. A lightweight framework written by Tekdi Technologies from common human-centred design practice; CC-BY-4.0 — reuse with credit to Tekdi Technologies."
 sources:
   - source: authored
     method: authored
@@ -27,6 +27,8 @@ last_updated: "2026-12-02"
 ---
 
 # Human-centred design
+
+*A lightweight framework by Tekdi Technologies, published under CC-BY-4.0. The method is common practice; this version is Tekdi's.*
 
 Human-centred design means designing **with** the people a solution is for,
 not just **for** them, and testing rough ideas with them early, while

@@ -13,6 +13,10 @@ description: >
   Fourth step of a four-skill journey after commons-discovery,
   commons-personas and commons-human-centred-design; leads to technical
   design.
+license: CC-BY-4.0
+metadata:
+  author: Tekdi Technologies
+  attribution: "Tekdi Technologies — a lightweight skill built on Tekdi's frameworks, CC-BY-4.0"
 ---
 
 # Commons product-first
@@ -212,3 +216,7 @@ The framework is CC-BY-4.0: credit "Principle: Tekdi Technologies; public
 version: AI Commons coalition brain" when its content is reused. Building
 block and DPI entries carry their own `licence` and `attribution` fields —
 keep them when quoting.
+
+---
+
+*By Tekdi Technologies. Published under CC-BY-4.0 — reuse with credit to Tekdi Technologies.*

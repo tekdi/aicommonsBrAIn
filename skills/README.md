@@ -71,6 +71,7 @@ they could not read the brain.
 
 ## Licence
 
-The skills and frameworks are CC-BY-4.0. Credit "AI Commons coalition
-brain"; for the product-first framework, also credit the principle to Tekdi
-Technologies.
+The skills and frameworks are by **Tekdi Technologies**, published under
+CC-BY-4.0: reuse, adapt and share them, crediting Tekdi Technologies. They are
+lightweight public versions; the product-first framework is a public version
+of Tekdi's Product First, Sustainable Open Source principle.

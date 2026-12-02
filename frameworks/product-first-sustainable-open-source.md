@@ -17,7 +17,7 @@ related_frameworks:
   - persona-analysis
   - human-centred-design
 licence: CC-BY-4.0
-attribution: "Principle: Tekdi Technologies. This lightweight public version: AI Commons coalition brain, CC-BY-4.0."
+attribution: "Tekdi Technologies. A lightweight public version of Tekdi Technologies' Product First, Sustainable Open Source principle; CC-BY-4.0 — reuse with credit to Tekdi Technologies."
 sources:
   - source: authored
     method: authored
@@ -29,8 +29,9 @@ last_updated: "2026-12-02"
 
 # Product-first, sustainable open source
 
-*This is a lightweight public version of a principle from Tekdi
-Technologies. It carries the core idea; it is not Tekdi's full practice.*
+*A lightweight public version of a principle from Tekdi Technologies,
+published under CC-BY-4.0. It carries the core idea; it is not Tekdi's full
+practice.*
 
 Most of what a public-interest solution needs has already been built
 somewhere: identity, payments, registries, forms, messaging, learning,

@@ -16,7 +16,7 @@ related_frameworks:
   - human-centred-design
   - product-first-sustainable-open-source
 licence: CC-BY-4.0
-attribution: "AI Commons coalition brain. Written for this brain from common practice; free to reuse under CC-BY-4.0 with credit."
+attribution: "Tekdi Technologies. A lightweight framework written by Tekdi Technologies from common problem-first discovery practice; CC-BY-4.0 — reuse with credit to Tekdi Technologies."
 sources:
   - source: authored
     method: authored
@@ -27,6 +27,8 @@ last_updated: "2026-12-02"
 ---
 
 # AS-IS to TO-BE discovery
+
+*A lightweight framework by Tekdi Technologies, published under CC-BY-4.0. The method is common practice; this version is Tekdi's.*
 
 Most public-interest technology that fails was a good answer to the wrong
 question. This framework keeps the question in front of you: describe how

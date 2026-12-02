@@ -16,7 +16,7 @@ related_frameworks:
   - human-centred-design
   - product-first-sustainable-open-source
 licence: CC-BY-4.0
-attribution: "AI Commons coalition brain. Written for this brain from the widely taught UX definition of personas; free to reuse under CC-BY-4.0 with credit."
+attribution: "Tekdi Technologies. A lightweight framework written by Tekdi Technologies from the widely taught UX definition of personas; CC-BY-4.0 — reuse with credit to Tekdi Technologies."
 sources:
   - source: authored
     method: authored
@@ -27,6 +27,8 @@ last_updated: "2026-12-02"
 ---
 
 # Persona analysis
+
+*A lightweight framework by Tekdi Technologies, published under CC-BY-4.0. The method is common practice; this version is Tekdi's.*
 
 A persona is a short, realistic description of one kind of person your
 solution serves: what they are trying to achieve, what they need, how they

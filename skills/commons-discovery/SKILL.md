@@ -12,6 +12,10 @@ description: >
   the future they want (TO-BE), before any talk of solutions or technology.
   First step of a four-skill journey that continues with commons-personas,
   commons-human-centred-design and commons-product-first.
+license: CC-BY-4.0
+metadata:
+  author: Tekdi Technologies
+  attribution: "Tekdi Technologies — a lightweight skill built on Tekdi's frameworks, CC-BY-4.0"
 ---
 
 # Commons discovery
@@ -158,3 +162,7 @@ building blocks, digital public goods (DPGs), digital public infrastructure
 
 The framework is CC-BY-4.0: credit "AI Commons coalition brain" when its
 content is reused.
+
+---
+
+*By Tekdi Technologies. Published under CC-BY-4.0 — reuse with credit to Tekdi Technologies.*
