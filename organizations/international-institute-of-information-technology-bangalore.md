@@ -27,6 +27,8 @@ Recorded because a digital public good here names it as owner.
 
 **Building blocks**
 
+- [eSignet](../building_blocks/esignet.md)
+- [Inji](../building_blocks/inji.md)
 - [MOSIP](../building_blocks/modular-open-source-identity-platform.md)
 - [OpenG2P](../building_blocks/openg2p.md)
 

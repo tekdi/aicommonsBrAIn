@@ -26,6 +26,7 @@ last_updated: '2026-12-01'
 
 **Building blocks**
 
+- [Anuvaad](../building_blocks/anuvaad.md)
 - [Bahmni](../building_blocks/bahmni.md)
 - [Chamilo](../building_blocks/chamilo.md)
 - [Cider](../building_blocks/cider.md)

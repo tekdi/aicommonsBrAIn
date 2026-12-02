@@ -32,5 +32,6 @@ Recorded because a digital public good here names it as owner.
 - [Sunbird Lern](../building_blocks/sunbird-lern.md)
 - [Sunbird RC](../building_blocks/sunbird-rc.md)
 - [Sunbird Saral](../building_blocks/sunbird-saral.md)
+- [Vakyansh](../building_blocks/vakyansh.md)
 
 <!-- END GENERATED LINKS -->
