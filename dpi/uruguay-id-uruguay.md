@@ -2,8 +2,6 @@
 name: ID Uruguay
 type: dpi
 schema_version: 1
-aliases:
-- Usuario gub.uy
 country: uruguay
 dpi_category: Identity
 status: Live
@@ -11,7 +9,6 @@ status_as_of: '2026-11-04'
 operator: agesic
 sectors:
 - General public services
-access_model: Free for residents; assurance level depends on how the identity was registered
 website: https://mi.iduruguay.gub.uy
 licence: CC-BY-4.0
 attribution: AI Commons coalition brain
