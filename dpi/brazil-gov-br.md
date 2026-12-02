@@ -12,7 +12,7 @@ status_as_of: '2026-03-24'
 operator: government-of-brazil-ministry-of-management-and-innovation-in-public-services
 sectors:
 - General public services
-access_model: Free account for citizens; bronze, silver and gold assurance levels
+access_model: Citizen account with bronze, silver and gold assurance levels
 website: https://www.gov.br
 licence: CC-BY-4.0
 attribution: AI Commons coalition brain

@@ -13,7 +13,7 @@ status_as_of: '2026-05-25'
 operator: ministry-of-digital-transformation-of-ukraine
 sectors:
 - General public services
-access_model: Free mobile app and web portal for citizens and businesses
+access_model: Mobile app and web portal for citizens and businesses
 website: https://diia.gov.ua
 licence: CC-BY-4.0
 attribution: AI Commons coalition brain
