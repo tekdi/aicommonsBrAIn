@@ -83,12 +83,14 @@ entities:
   building_block:
     folder: building_blocks
     description: >
-      A reusable open digital good — software, data, AI model, standard or
-      content — that an implementer can adopt rather than build. Recognised
-      DPGs are seeded from the DPG registry; dpg_status records the registry's
-      verdict as of dpg_status_as_of and nothing more. Recognition means the good met the DPG
-      Standard; it is not evidence of quality, maturity, fitness for a context
-      or deployment at scale, and must never be presented as such.
+      An open-source, reusable building block — software, data, AI system or
+      content — that an implementer can adopt rather than build. Being a
+      Digital Public Good is a property some blocks have, not the definition:
+      `dpg_status` says whether the DPG registry recognises it (and until
+      when), and a block may be here without ever having been assessed.
+      Recognition means the block met the DPG Standard when assessed; it is
+      not evidence of quality, maturity, fitness for a context or deployment
+      at scale, and must never be presented as such.
     orphan_exempt: true
     rollup: { group_by: bb_type }
     fields:
@@ -100,6 +102,10 @@ entities:
       dpg_status:      { vocab: "6" }
       dpg_status_as_of: { type: str }
       dpg_since:       { type: str }
+      dpg_decision_date: { type: str }
+      # The registry's own expiry for the recognition; blank where it states
+      # none. Never computed here.
+      dpg_expiry:      { type: str }
       # The good's own licence(s), copied exactly as its source declares them
       # (SPDX-style ids, including NC and SA licences) — the fact a reader most
       # needs before reusing it. Distinct from `licence`, which licenses this
@@ -245,6 +251,10 @@ entities:
 
 # None of the product's convention checks apply: there are no people, no
 # affiliations, no disclosure fields and no delivery edges in this brain.
+# Agent skills that apply this brain's frameworks live in skills/; they are
+# product, not entities.
+excluded_paths: [skills]
+
 checks: []
 
 # No edge here carries a role.
@@ -277,6 +287,7 @@ vocabularies:
     - "CC-BY-4.0"
     - "CC-BY-SA-4.0"
     - "CC0-1.0"
+    - "Source terms unstated"
   "11":
     - "Attributed to a named originator"
     - "Generic practice"
@@ -330,13 +341,20 @@ vocabularies:
     - "Oceania"
   "9":
     - "Discovery"
+    - "Human-centred design"
     - "Persona analysis"
-    - "Problem understanding"
+    - "Product-first reuse"
     - "Tech design"
-    - "UX-led solution design"
   # END GENERATED
 
 rules:
+
+  - id: dpg-status-dated
+    applies_to: [building_blocks]
+    when: { field: dpg_status, equals: "Recognised DPG" }
+    require: dpg_status_as_of
+    severity: error
+    message: "a DPG recognition with no as-of date cannot be told apart from a lapsed one"
 
   # -- Shape ------------------------------------------------------------------
   - id: country-iso3

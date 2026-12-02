@@ -144,12 +144,14 @@ UN M49 macro-regions.
 
 ## 9. Workflow stage
 
-The stages of the solution-design workflow a framework serves.
+The stages of the solution-design workflow a framework serves, in order:
+problem-first discovery, the people it is for, a human-centred design, then
+reuse before build — and only then technical design.
 
 - Discovery
-- Problem understanding
 - Persona analysis
-- UX-led solution design
+- Human-centred design
+- Product-first reuse
 - Tech design
 
 ---
@@ -162,6 +164,11 @@ seeded third-party content keeps the licence its source publishes it under.
 - CC-BY-4.0
 - CC-BY-SA-4.0
 - CC0-1.0
+- Source terms unstated
+
+`Source terms unstated` marks an entry that carries a source's own text
+(a description, say) where the source publishes no licence for it. The text
+is reproduced with attribution on trust in the source, not under CC-BY.
 
 ---
 

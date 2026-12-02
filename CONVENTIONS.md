@@ -47,12 +47,15 @@ invented entries.
 |---|---|
 | `organizations/` | A body that maintains, operates or publishes something here — never a member list |
 | `countries/` | A country, created only when something here needs it |
-| `building_blocks/` | A reusable open digital good; DPG status copied from the registry |
+| `building_blocks/` | An open-source reusable building block; whether it is a recognised DPG, and until when, is a field |
 | `dpi/` | One DPI system in one country, at the status its source supports |
 | `standards/` | A published technical or data standard |
 | `frameworks/` | A lightweight CC-BY framework for one or more workflow stages |
 | `glossary/` | A term of art and the meaning used here |
 | `activities/` | Generated monthly log; entries live in `activities/entries/` |
+
+`skills/` is not an entity folder: it holds agent skills that walk a team
+through the workflow stages using this brain's frameworks.
 
 `SCHEMA.yml` holds each type's full `description:` — what it means and what it
 must not be cited as. Read it before drawing anything out of an entry.

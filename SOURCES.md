@@ -37,9 +37,12 @@ memory of an API.
 | **Probe** | Fetch the registry listing; it must return a non-empty list of goods |
 | **Licence** | No licence statement for the registry's content (registry page read 2026-12-01; `/terms` and `/legal` return 404). Entries therefore record facts only, in this brain's words, credited "Data: Digital Public Goods Alliance registry" with a link — never the registry's descriptions. |
 
-**Trust for:** `building_blocks` — name, dpg_status, bb_type, sdgs, repository,
-website, dpg_since, aliases, owners (as named), and above all `open_licences`,
-copied exactly as declared. A DPG entry without them fails validation.
+**Trust for:** `building_blocks` — name, description (reproduced with
+attribution; the registry runs its own QA on submissions — Parth Lawate,
+2026-12-02), dpg_status, dpg_decision_date, dpg_expiry, bb_type, sdgs,
+repository, website, dpg_since, aliases, owners (as named), and above all
+`open_licences`, copied exactly as declared. A DPG entry without them fails
+validation.
 
 **Do not trust for:** maturity, quality, scale of use; deployment — its
 country list is self-reported and goes to `reported_deployments`, never
@@ -80,6 +83,40 @@ have an agreement covering one.
 
 **Do not trust for:** live status anywhere outside India. An agreement or MoU
 is `Planned`, never `Live`.
+
+### `sunbird_org`, `elevate_shikshalokam`, `mosip_io`
+
+| | |
+|---|---|
+| **What** | The building blocks' own sites: sunbird.org, elevate.shikshalokam.org, mosip.io |
+| **Access** | `read` |
+| **Cost** | cheap |
+| **Probe** | The site lists at least one building block with a description |
+| **Licence** | Not stated per page; facts and short descriptions taken with attribution |
+
+Declared trusted by Parth Lawate (curator), 2026-12-02, for the building
+blocks each one publishes.
+
+**Trust for:** `building_blocks` — what the block does, its components, its
+website and repository, and any adoption the site itself states.
+
+**Do not trust for:** `open_licences` (read the repository's licence file
+instead — see `github`), or deployment claims about countries, which are the
+publisher's own account and go to `reported_deployments`, never `dpi`.
+
+### `github`
+
+| | |
+|---|---|
+| **What** | A building block's source repository on GitHub, read through the API |
+| **Access** | `read` |
+| **Cost** | cheap |
+| **Probe** | `repos/{owner}/{repo}` returns the repository with a `license` object |
+| **Licence** | Facts only |
+
+**Trust for:** `building_blocks.open_licences` (the SPDX id GitHub detects in
+the licence file; `NOASSERTION` is recorded as blank, never guessed),
+`repository`.
 
 ### `un_m49`
 
