@@ -142,13 +142,58 @@ in `aliases`.
 
 **Trust for:** frameworks and glossary entries its author has cleared.
 
+### `official`
+
+| | |
+|---|---|
+| **What** | A government's or operating agency's own page about its own system — a ministry, central bank, ID authority or programme site |
+| **Access** | `read` |
+| **Cost** | cheap |
+| **Probe** | The cited page loads and names the system |
+| **Licence** | Facts only, in this brain's words |
+
+**Trust for:** `dpi.status`, `dpi.operator`, `dpi.website`, `dpi.access_model`
+— for that operator's own system. The most direct source there is, so it
+outranks every tracker.
+
+**Do not trust for:** claims about other countries, or adoption figures it
+does not date.
+
+### `world_bank_id4d`
+
+| | |
+|---|---|
+| **What** | World Bank Identification for Development (ID4D) — country ID system data and diagnostics |
+| **Access** | `read` |
+| **Cost** | cheap |
+| **Probe** | The cited ID4D page loads and covers the named country |
+| **Licence** | World Bank content is generally CC-BY-4.0; confirm on the page cited |
+
+**Trust for:** existence and status of a country's foundational ID system,
+as of the date the page states.
+
+**Do not trust for:** anything newer than its own publication date.
+
+### `fifty_in_five`
+
+| | |
+|---|---|
+| **What** | The 50-in-5 campaign — countries committed to designing, launching and scaling DPI |
+| **Access** | `read` |
+| **Cost** | cheap |
+| **Probe** | The campaign site lists participating countries |
+| **Licence** | Facts only |
+
+**Trust for:** that a country has committed to the campaign.
+
+**Do not trust for:** the status of any system — a commitment is not a
+deployment; at most `Planned`, and only where a specific system is named.
+
 ### Candidates — not yet declared
 
-Each would add country coverage; none has been probed, so nothing may cite it
-yet: GovStack building-block specifications; World Bank ID4D (identity systems
-by country); the 50-in-5 campaign (countries committed to DPI); the DPI Map
-(country-level DPI tracking). Declare one here, with a probe and its licence,
-before the first entry rests on it.
+GovStack building-block specifications; the DPI Map (country-level DPI
+tracking). Declare one here, with a probe and its licence, before an entry
+rests on it.
 
 ---
 
