@@ -163,7 +163,7 @@ does not date.
 
 | | |
 |---|---|
-| **What** | World Bank Identification for Development (ID4D) — country ID system data and diagnostics |
+| **What** | World Bank Identification for Development (ID4D) — country ID system data and diagnostics — and the World Bank's own project documents on national ID programmes (implementation status reports) |
 | **Access** | `read` |
 | **Cost** | cheap |
 | **Probe** | The cited ID4D page loads and covers the named country |
