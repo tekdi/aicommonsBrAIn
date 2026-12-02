@@ -184,6 +184,8 @@ def main() -> int:
     ap.add_argument("--m49", type=Path, required=True)
     ap.add_argument("--as-of", required=True, help="date the snapshot was fetched")
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--refresh", action="store_true",
+                    help="rewrite registry-created building blocks; keep existing orgs/countries")
     args = ap.parse_args()
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.as_of):
         ap.error("--as-of must be YYYY-MM-DD")
@@ -265,6 +267,7 @@ def main() -> int:
                 unmapped_values["sdg"].add(str(s))
         owner = org_slug(r.get("ownerName"), r.get("ownerType"), public_url)
         deployments = sorted({c for c in (country_slug(x) for x in r.get("deploymentCountries") or []) if c})
+        description = clean(r.get("description"))
         fields = {
             "name": clean(r.get("name")),
             "type": "building_block",
@@ -274,6 +277,8 @@ def main() -> int:
             "dpg_status": "Recognised DPG" if r.get("status") == "DPG" else None,
             "dpg_status_as_of": as_of,
             "dpg_since": clean(r.get("dpgSince")),
+            "dpg_decision_date": clean(r.get("decisionDate")),
+            "dpg_expiry": clean(r.get("expiryDate")),
             "open_licences": [l for l in (clean(x) for x in r.get("openLicense") or []) if l],
             "solution_types": [t for t in (clean(x) for x in r.get("solutionType") or []) if t],
             "sdgs": sdgs,
@@ -281,7 +286,10 @@ def main() -> int:
             "reported_deployments": deployments,
             "repository": clean(r.get("sourceURL")),
             "website": clean(r.get("websiteURL")),
-            "licence": "CC-BY-4.0",
+            # The entry reproduces the registry's description, and the registry
+            # publishes no licence for it (SOURCES.md) — so this entry is not
+            # CC-BY, whatever the brain's default.
+            "licence": "Source terms unstated" if description else "CC-BY-4.0",
             "attribution": ATTRIBUTION,
             "sources": [{"source": "dpg_registry", "method": "public",
                          "ref": public_url, "verified": as_of}],
@@ -290,20 +298,24 @@ def main() -> int:
             "first_logged": as_of,
             "last_updated": as_of,
         }
-        lines = [f"# {fields['name']}", "",
-                 f"A digital public good listed in the DPG registry"
-                 + (f" ({category.lower()})." if category else "."),
-                 "", f"- Registry entry: <{public_url}>"]
+        status_line = "A recognised Digital Public Good"
+        if fields["dpg_expiry"]:
+            status_line += f" (recognition expires {fields['dpg_expiry']} per the registry)"
+        status_line += (f", {category.lower()}." if category else ".")
+        lines = [f"# {fields['name']}", "", status_line, ""]
+        if description:
+            lines += ["## Description", "", f"> {description}",
+                      "", "— from the DPG registry, reproduced with attribution.", ""]
+        lines += ["## Links", "", f"- Registry entry: <{public_url}>"]
         if fields["repository"]:
             lines.append(f"- Source: <{fields['repository']}>")
         if fields["website"]:
             lines.append(f"- Website: <{fields['website']}>")
         lines += ["",
-                  "This entry records facts from the registry; the registry entry has the "
-                  "good's own description. Recognition means the good met the DPG Standard "
-                  "when assessed — it is not a statement about quality, maturity or fitness "
-                  "for any context. Countries under `reported_deployments` are self-reported "
-                  "by the applicant and unverified."]
+                  "Recognition means the good met the DPG Standard when assessed — it is "
+                  "not a statement about quality, maturity or fitness for any context. "
+                  "Countries under `reported_deployments` are self-reported by the "
+                  "applicant and unverified."]
         blocks[slug] = (fields, "\n".join(lines))
 
     plan = ([("building_blocks", s, f, b) for s, (f, b) in blocks.items()]
@@ -311,8 +323,25 @@ def main() -> int:
                for s, f in orgs.items()]
             + [("countries", s, f, f"# {f['name']}\n") for s, f in countries.items()])
 
-    existing = [p for folder, slug, _, _ in plan
-                if (p := args.wiki / folder / f"{slug}.md").exists()]
+    # --refresh rewrites building blocks this script created (they carry the
+    # registry's external_ref), keeping each one's first_logged; organizations
+    # and countries that already exist are left alone. Anything else existing
+    # is still a refusal.
+    existing, keep = [], set()
+    for folder, slug, fields, _ in plan:
+        p = args.wiki / folder / f"{slug}.md"
+        if not p.exists():
+            continue
+        text = p.read_text(encoding="utf-8")
+        if args.refresh and folder == "building_blocks" and "store: dpg_registry" in text:
+            m = re.search(r"^first_logged: '?([0-9-]+)'?$", text, re.MULTILINE)
+            if m:
+                fields["first_logged"] = m.group(1)
+        elif args.refresh and folder in ("organizations", "countries"):
+            keep.add((folder, slug))
+        else:
+            existing.append(p)
+    plan = [x for x in plan if (x[0], x[1]) not in keep]
     print(f"{len(blocks)} building blocks, {len(orgs)} organizations, {len(countries)} countries")
     if unmapped_countries:
         print("country names not mapped (dropped, not guessed):")
