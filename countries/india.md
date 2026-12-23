@@ -2,6 +2,8 @@
 name: India
 type: country
 schema_version: 1
+aliases:
+  - Republic of India
 iso3: IND
 un_region: Asia
 licence: CC-BY-4.0
@@ -12,7 +14,7 @@ sources:
   ref: ISO 3166-1 IND; UN M49 region
   verified: '2026-12-01'
 first_logged: '2026-12-01'
-last_updated: '2026-12-01'
+last_updated: '2026-12-23'
 ---
 
 # India
